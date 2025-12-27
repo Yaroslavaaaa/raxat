@@ -1,0 +1,105 @@
+.language-switcher {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .language-switcher__current {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    transition: all 0.2s ease;
+    min-width: 70px;
+    justify-content: space-between;
+  }
+  
+  .language-switcher__current:hover {
+    border-color: #888;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .language-switcher__flag {
+    font-size: 16px;
+  }
+  
+  .language-switcher__code {
+    flex-grow: 1;
+    text-align: left;
+  }
+  
+  .language-switcher__arrow {
+    transition: transform 0.2s ease;
+  }
+  
+  .language-switcher__arrow--open {
+    transform: rotate(180deg);
+  }
+  
+  .language-switcher__dropdown {
+    position: absolute;
+    top: calc(100% + 4px);
+    right: 0;
+    min-width: 180px;
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    overflow: hidden;
+  }
+  
+  .language-switcher__option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 10px 12px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    color: #333;
+    transition: background-color 0.2s ease;
+  }
+  
+  .language-switcher__option:hover {
+    background-color: #f5f5f5;
+  }
+  
+  .language-switcher__option--active {
+    background-color: #f0f7ff;
+  }
+  
+  .language-switcher__option-flag {
+    font-size: 18px;
+    min-width: 24px;
+  }
+  
+  .language-switcher__option-text {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+  }
+  
+  .language-switcher__option-name {
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+  }
+  
+  .language-switcher__option-native {
+    font-size: 12px;
+    color: #666;
+  }
+  
+  .language-switcher__option-check {
+    color: #007aff;
+    flex-shrink: 0;
+  }

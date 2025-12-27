@@ -1,0 +1,1185 @@
+{
+    "meta": {
+      "last_updated": "2023-11-15T10:00:00Z",
+      "version": "1.0",
+      "supported_languages": ["ru", "kk", "en", "zh"]
+    },
+    
+    "categories": [
+      {
+        "id": 1,
+        "name": {
+          "ru": "Шоколад",
+          "kk": "Шоколад",
+          "en": "Chocolate",
+          "zh": "巧克力"
+        },
+        "img": "./images/chocolate.jpg"
+      },
+      {
+        "id": 2,
+        "name": {
+          "ru": "Конфеты",
+          "kk": "Кәмпиттер",
+          "en": "Candies",
+          "zh": "糖果"
+        },
+        "img": "./images/candy.jpg"
+      },
+      {
+        "id": 3,
+        "name": {
+          "ru": "Шоколадная паста",
+          "kk": "Шоколадты паста",
+          "en": "Chocolate spread",
+          "zh": "巧克力酱"
+        },
+        "img": "./images/chocolate-paste.jpg"
+      },
+      {
+        "id": 4,
+        "name": {
+          "ru": "Печенье",
+          "kk": "Печенье",
+          "en": "Cookies",
+          "zh": "饼干"
+        },
+        "img": "./images/cookie.jpg"
+      },
+      {
+        "id": 5,
+        "name": {
+          "ru": "Вафли",
+          "kk": "Вафли",
+          "en": "Wafers",
+          "zh": "华夫饼"
+        },
+        "img": "./images/wafflies.jpg"
+      },
+      {
+        "id": 6,
+        "name": {
+          "ru": "Драже",
+          "kk": "Драже",
+          "en": "Dragee",
+          "zh": "糖衣杏仁 / 糖球"
+        },
+        "img": "./images/dragee.jpg"
+      }
+    ],
+    
+    "subcategories": [
+  {
+    "id": 1,
+    "category_id": 1,
+    "name": {
+      "ru": "Шоколад черный",
+      "kk": "Шоколад",
+      "en": "Dark chocolate",
+      "zh": "黑巧克力"
+    }
+  },
+  {
+    "id": 2,
+    "category_id": 1,
+    "name": {
+      "ru": "Шоколад с добавками",
+      "kk": "Қоспалары бар шоколад",
+      "en": "Chocolate with additives",
+      "zh": "带添加剂的巧克力"
+    }
+  },
+  {
+    "id": 3,
+    "category_id": 1,
+    "name": {
+      "ru": "Шоколад темный",
+      "kk": "Қара шоколад",
+      "en": "Dark chocolate",
+      "zh": "深色巧克力"
+    }
+  },
+  {
+    "id": 4,
+    "category_id": 2,
+    "name": {
+      "ru": "Конфеты глазированные с помадным корпусом",
+      "kk": "Помадалы корпусы бар глазирленген кәмпиттер",
+      "en": "Glazed candies with fondant body",
+      "zh": "糖霜夹心挂糖衣糖果"
+    }
+  },
+  {
+    "id": 5,
+    "category_id": 2,
+    "name": {
+      "ru": "Конфеты глазированные с пралиновым корпусом",
+      "kk": "Пралинді корпусы бар глазирленген кәмпиттер",
+      "en": "Glazed candies with praline body",
+      "zh": "果仁糖夹心挂糖衣糖果"
+    }
+  },
+  {
+    "id": 6,
+    "category_id": 2,
+    "name": {
+      "ru": "Конфеты с начинкой",
+      "kk": "Сыйымдысы бар кәмпиттер",
+      "en": "Candies with filling",
+      "zh": "夹心糖果"
+    }
+  },
+  {
+    "id": 7,
+    "category_id": 3,
+    "name": {
+      "ru": "Шоколадно-ореховая паста",
+      "kk": "Шоколадты-жаңғақты паста",
+      "en": "Chocolate-nut spread",
+      "zh": "巧克力坚果酱"
+    }
+  },
+  {
+    "id": 8,
+    "category_id": 4,
+    "name": {
+      "ru": "Печенье сахарное",
+      "kk": "Қантты печенье",
+      "en": "Sugar cookies",
+      "zh": "砂糖饼干"
+    }
+  },
+  {
+    "id": 9,
+    "category_id": 4,
+    "name": {
+      "ru": "Печенье затяжное",
+      "kk": "Созыңқы печенье",
+      "en": "Pulled cookies",
+      "zh": "拉制饼干"
+    }
+  },
+  {
+    "id": 10,
+    "category_id": 5,
+    "name": {
+      "ru": "Вафли",
+      "kk": "Вафли",
+      "en": "Wafers",
+      "zh": "华夫饼"
+    }
+  },
+  {
+    "id": 11,
+    "category_id": 6,
+    "name": {
+      "ru": "Драже ореховое",
+      "kk": "Жаңғақты драже",
+      "en": "Nut dragee",
+      "zh": "坚果糖球"
+    }
+  },
+  {
+    "id": 12,
+    "category_id": 6,
+    "name": {
+      "ru": "Драже фруктово-ягодное",
+      "kk": "Жеміс-жидек дражесі",
+      "en": "Fruit and berry dragee",
+      "zh": "水果浆果糖球"
+    }
+  }
+],
+    
+    "products": [
+  {
+    "id": 1,
+    "name": {
+      "ru": "Rakhat 80% какао",
+      "kk": "Rakhat 80% какао",
+      "en": "Rakhat 80% cocoa",
+      "zh": "Rakhat 80% 可可"
+    },
+    "category_id": 1,
+    "subcategory_id": 1,
+    "img": "./images/chocolate-rakhat-80.jpg",
+    "composition": {
+      "ru": "Какао тёртое, какао масло, сахар, какао порошок, эмульгатор - лецитин соевый; соль поваренная, усилитель вкуса и аромата – экстракт натуральной ванили.",
+      "kk": "Үгітілген какао, какао майы, қант, какао ұнтағы, эмульгатор - соя лецитині; ас тұзы, дәм мен хош итін күшейткіш – табиғи ваниль экстракты.",
+      "en": "Cocoa mass, cocoa butter, sugar, cocoa powder, emulsifier - soy lecithin; salt, flavor and aroma enhancer – natural vanilla extract.",
+      "zh": "可可浆，可可脂，糖，可可粉，乳化剂 - 大豆卵磷脂；食盐，风味增强剂 – 天然香草提取物。"
+    },
+    "description": {
+      "ru": "Горький шоколад с высоким содержанием какао продуктов, свыше 80%.",
+      "kk": "Какао өнімдерінің жоғары мөлшері бар ащы шоколад, 80% жоғары.",
+      "en": "Bitter chocolate with a high content of cocoa products, over 80%.",
+      "zh": "高可可产品含量的苦巧克力，超过80%。"
+    },
+    "package_type": {
+      "ru": "Плитка 100 г",
+      "kk": "100 г тақтайша",
+      "en": "100 g bar",
+      "zh": "100克块状"
+    },
+    "weight_grams": 100,
+    "nutritional_info": {
+      "energy_kcal": 587,
+      "proteins_grams": 10.3,
+      "fats_grams": 46.8,
+      "carbohydrates_grams": 30.8
+    },
+    "shelf_life_days": 548
+  },
+  {
+    "id": 2,
+    "name": {
+      "ru": "Rakhat 70% какао",
+      "kk": "Rakhat 70% какао",
+      "en": "Rakhat 70% cocoa",
+      "zh": "Rakhat 70% 可可"
+    },
+    "category_id": 1,
+    "subcategory_id": 1,
+    "img": "./images/chocolate-rakhat-70.jpg",
+    "composition": {
+      "ru": "Какао тёртое, сахар, какао масло, какао порошок, эмульгатор - лецитин соевый; соль поваренная, усилитель вкуса и аромата - экстракт натуральной ванили.",
+      "kk": "Үгітілген какао, қант, какао майы, какао ұнтағы, эмульгатор - соя лецитині; ас тұзы, дәм мен хош итін күшейткіш – табиғи ваниль экстракты.",
+      "en": "Cocoa mass, sugar, cocoa butter, cocoa powder, emulsifier - soy lecithin; salt, flavor and aroma enhancer – natural vanilla extract.",
+      "zh": "可可浆，糖，可可脂，可可粉，乳化剂 - 大豆卵磷脂；食盐，风味增强剂 – 天然香草提取物。"
+    },
+    "description": {
+      "ru": "Горький шоколад с высоким содержанием какао продуктов, свыше 70%.",
+      "kk": "Какао өнімдерінің жоғары мөлшері бар ащы шоколад, 70% жоғары.",
+      "en": "Bitter chocolate with a high content of cocoa products, over 70%.",
+      "zh": "高可可产品含量的苦巧克力，超过70%。"
+    },
+    "package_type": {
+      "ru": "Плитка 100 г",
+      "kk": "100 г тақтайша",
+      "en": "100 g bar",
+      "zh": "100克块状"
+    },
+    "weight_grams": 100,
+    "nutritional_info": {
+      "energy_kcal": 567,
+      "proteins_grams": 8.9,
+      "fats_grams": 42.3,
+      "carbohydrates_grams": 38.3
+    },
+    "shelf_life_days": 548
+  },
+  {
+    "id": 3,
+    "name": {
+      "ru": "Набор шоколада «Rakhat» 65%, 70%, 80%",
+      "kk": "«Rakhat» шоколад жиынтығы 65%, 70%, 80%",
+      "en": "Rakhat Chocolate Set 65%, 70%, 80%",
+      "zh": "Rakhat巧克力套装 65%, 70%, 80%"
+    },
+    "category_id": 1,
+    "subcategory_id": 1,
+    "img": "./images/chocolate-rakhat-set.jpg",
+    "composition": {
+      "ru": "Какао тёртое, сахар, какао масло, какао порошок, эмульгатор - лецитин соевый; соль поваренная, усилитель вкуса и аромата - экстракт натуральной ванили.",
+      "kk": "Үгітілген какао, қант, какао майы, какао ұнтағы, эмульгатор - соя лецитині; ас тұзы, дәм мен хош итін күшейткіш – табиғи ваниль экстракты.",
+      "en": "Cocoa mass, sugar, cocoa butter, cocoa powder, emulsifier - soy lecithin; salt, flavor and aroma enhancer – natural vanilla extract.",
+      "zh": "可可浆，糖，可可脂，可可粉，乳化剂 - 大豆卵磷脂；食盐，风味增强剂 – 天然香草提取物。"
+    },
+    "description": {
+      "ru": "Натуральный горький шоколад с высоким содержанием какао продуктов (плитка 7г). Набор из трёх видов.",
+      "kk": "Какао өнімдерінің жоғары мөлшері бар табиғи ащы шоколад (7г тақтайша). Үш түрлі нұсқаның жиынтығы.",
+      "en": "Natural bitter chocolate with a high content of cocoa products (7g bar). Set of three varieties.",
+      "zh": "高可可产品含量的天然苦巧克力（7克块）。三种口味的套装。"
+    },
+    "package_type": {
+      "ru": "Пластиковая упаковка 168 г",
+      "kk": "168 г пластикалық қаптама",
+      "en": "Plastic package 168 g",
+      "zh": "塑料包装 168克"
+    },
+    "weight_grams": 168,
+    "nutritional_info": {
+      "energy_kcal": 568,
+      "proteins_grams": 9.2,
+      "fats_grams": 42.6,
+      "carbohydrates_grams": 37.4
+    },
+    "shelf_life_days": 548
+  },
+  {
+    "id": 4,
+    "name": {
+      "ru": "Шоколад с молочной начинкой «Umka bear»",
+      "kk": "«Umka bear» сүтті іші бар шоколад",
+      "en": "Chocolate with milk filling «Umka bear»",
+      "zh": "带牛奶夹心的巧克力 «Umka bear»"
+    },
+    "category_id": 1,
+    "subcategory_id": 2,
+    "img": "./images/chocolate-umka.png",
+    "composition": {
+      "ru": "Сахар, молоко цельное сухое, жир растительный (пальмовое масло), какао масло, какао тертое, жир молочный, эмульгатор – лецитин соевый; соль поваренная, ароматизатор натуральный, усилитель вкуса и аромата – экстракт натуральной ванили; антиокислитель – NovaSOL COF (аскорбиновая кислота, альфа-Токоферол).",
+      "kk": "Қант, тұтас құрғақ сүт, өсімдік майы (пальма майы), какао майы, үгітілген какао, сүт майы, эмульгатор – соя лецитині; ас тұзы, табиғи хош итін бергіш, дәм мен хош итін күшейткіш – табиғи ваниль экстракты; антиоксидант – NovaSOL COF (аскорбин қышқылы, альфа-токоферол).",
+      "en": "Sugar, whole milk powder, vegetable fat (palm oil), cocoa butter, cocoa mass, milk fat, emulsifier – soy lecithin; salt, natural flavor, flavor and aroma enhancer – natural vanilla extract; antioxidant – NovaSOL COF (ascorbic acid, alpha-Tocopherol).",
+      "zh": "糖，全脂奶粉，植物油（棕榈油），可可脂，可可浆，乳脂，乳化剂 – 大豆卵磷脂；盐，天然香料，风味增强剂 – 天然香草提取物；抗氧化剂 – NovaSOL COF（抗坏血酸，α-生育酚）。"
+    },
+    "description": {
+      "ru": "Молочный шоколад с нежной, молочно-сливочной начинкой — для самых маленьких сладкоежек.",
+      "kk": "Нәзік, сүтті-кремді іші бар сүтті шоколад – ең кішкентай тәтті құмарлар үшін.",
+      "en": "Milk chocolate with a tender, milky-creamy filling — for the youngest sweet tooths.",
+      "zh": "带有细腻牛奶奶油夹心的牛奶巧克力 — 专为最年幼的甜食爱好者打造。"
+    },
+    "package_type": {
+      "ru": "Шоколад с начинкой 40 г",
+      "kk": "40 г іші бар шоколад",
+      "en": "40 g filled chocolate",
+      "zh": "夹心巧克力 40克"
+    },
+    "weight_grams": 40,
+    "nutritional_info": {
+      "energy_kcal": 573,
+      "proteins_grams": 5.6,
+      "fats_grams": 39.4,
+      "carbohydrates_grams": 51.5
+    },
+    "shelf_life_days": 180
+  },
+  {
+    "id": 5,
+    "name": {
+      "ru": "Tomiris цветущая вишня",
+      "kk": "Tomiris гүлдейтін шие",
+      "en": "Tomiris flowering cherry",
+      "zh": "Tomiris 盛开樱桃"
+    },
+    "category_id": 1,
+    "subcategory_id": 2,
+    "img": "./images/chocolate-tomiris-cherry.jpg",
+    "composition": {
+      "ru": "Какао тёртое, сахар, какао масло, какао порошок, вишня (сухофрукт), эмульгатор – лецитин соевый; соль поваренная, усилитель вкуса и аромата – экстракт натуральной ванили.",
+      "kk": "Үгітілген какао, қант, какао майы, какао ұнтағы, шие (құрғақ жеміс), эмульгатор – соя лецитині; ас тұзы, дәм мен хош итін күшейткіш – табиғи ваниль экстракты.",
+      "en": "Cocoa mass, sugar, cocoa butter, cocoa powder, cherry (dried fruit), emulsifier – soy lecithin; salt, flavor and aroma enhancer – natural vanilla extract.",
+      "zh": "可可浆，糖，可可脂，可可粉，樱桃（干果），乳化剂 – 大豆卵磷脂；盐，风味增强剂 – 天然香草提取物。"
+    },
+    "description": {
+      "ru": "Шоколад с содержанием какао-продуктов не менее 58%, с добавлением сушеной ягоды вишни.",
+      "kk": "Какао өнімдерінің мөлшері кемінде 58% және құрғақ шие жидегі қосылған шоколад.",
+      "en": "Chocolate with a cocoa product content of at least 58%, with the addition of dried cherry berries.",
+      "zh": "可可产品含量不低于58%，并添加了樱桃干的巧克力。"
+    },
+    "package_type": {
+      "ru": "Плитка 90 г",
+      "kk": "90 г тақтайша",
+      "en": "90 g bar",
+      "zh": "90克块状"
+    },
+    "weight_grams": 90,
+    "nutritional_info": {
+      "energy_kcal": 513,
+      "proteins_grams": 7.5,
+      "fats_grams": 34.4,
+      "carbohydrates_grams": 43.7
+    },
+    "shelf_life_days": 548
+  },
+  {
+    "id": 6,
+    "name": {
+      "ru": "iQube Chocolate изюм",
+      "kk": "iQube Chocolate жүзім",
+      "en": "iQube Chocolate raisins",
+      "zh": "iQube巧克力葡萄干"
+    },
+    "category_id": 1,
+    "subcategory_id": 2,
+    "img": "./images/chocolate-iqube-raisins.png",
+    "composition": {
+      "ru": "Сахар, изюм, какао масло, какао тёртое, сыворотка молочная сухая, молоко цельное сухое, жир молочный, эмульгатор – лецитин соевый; фруктоза, усилитель вкуса и аромата – экстракт натуральной ванили.",
+      "kk": "Қант, жүзім, какао майы, үгітілген какао, құрғақ сүт сарысуы, тұтас құрғақ сүт, сүт майы, эмульгатор – соя лецитині; фруктоза, дәм мен хош итін күшейткіш – табиғи ваниль экстракты.",
+      "en": "Sugar, raisins, cocoa butter, cocoa mass, dry milk whey, whole milk powder, milk fat, emulsifier – soy lecithin; fructose, flavor and aroma enhancer – natural vanilla extract.",
+      "zh": "糖，葡萄干，可可脂，可可浆，乳清粉，全脂奶粉，乳脂，乳化剂 – 大豆卵磷脂；果糖，风味增强剂 – 天然香草提取物。"
+    },
+    "description": {
+      "ru": "Натуральный шоколад с добавлением изюма и легким ароматом ванили. Вкусный и доступный источник энергии.",
+      "kk": "Жүзім қосылған және жеңіл ваниль хош иісі бар табиғи шоколад. Дәмді және қол жетімді энергия көзі.",
+      "en": "Natural chocolate with the addition of raisins and a light vanilla aroma. A tasty and affordable source of energy.",
+      "zh": "添加了葡萄干并带有淡雅香草香气的天然巧克力。美味且实惠的能量来源。"
+    },
+    "package_type": {
+      "ru": "Плитка 70 г",
+      "kk": "70 г тақтайша",
+      "en": "70 g bar",
+      "zh": "70克块状"
+    },
+    "weight_grams": 70,
+    "nutritional_info": {
+      "energy_kcal": 482,
+      "proteins_grams": 3.7,
+      "fats_grams": 26.1,
+      "carbohydrates_grams": 60.0
+    },
+    "shelf_life_days": 365
+  },
+  {
+    "id": 7,
+    "name": {
+      "ru": "Казахстанский",
+      "kk": "Қазақстандық",
+      "en": "Kazakhstansky",
+      "zh": "哈萨克斯坦牌"
+    },
+    "category_id": 1,
+    "subcategory_id": 3,
+    "img": "./images/chocolate-kazakhstan-100.jpg",
+    "composition": {
+      "ru": "Сахар, какао тёртое, какао масло, сыворотка молочная сухая, молоко цельное сухое, эмульгатор – лецитин соевый; усилитель вкуса и аромата – экстракт натуральной ванили.",
+      "kk": "Қант, үгітілген какао, какао майы, құрғақ сүт сарысуы, тұтас құрғақ сүт, эмульгатор – соя лецитині; дәм мен хош итін күшейткіш – табиғи ваниль экстракты.",
+      "en": "Sugar, cocoa mass, cocoa butter, dry milk whey, whole milk powder, emulsifier – soy lecithin; flavor and aroma enhancer – natural vanilla extract.",
+      "zh": "糖，可可浆，可可脂，乳清粉，全脂奶粉，乳化剂 – 大豆卵磷脂；风味增强剂 – 天然香草提取物。"
+    },
+    "description": {
+      "ru": "Шоколад, изготовленный по классической технологии из высококачественных какао-бобов, с содержанием какао-продуктов не менее 45%.",
+      "kk": "Жоғары сапалы какао бұршақтарынан классикалық технология бойынша жасалған шоколад, какао өнімдерінің мөлшері кемінде 45%.",
+      "en": "Chocolate made using classic technology from high-quality cocoa beans, with a cocoa product content of at least 45%.",
+      "zh": "采用经典工艺，由高品质可可豆制成的巧克力，可可产品含量不低于45%。"
+    },
+    "package_type": {
+      "ru": "Плитка 100 г",
+      "kk": "100 г тақтайша",
+      "en": "100 g bar",
+      "zh": "100克块状"
+    },
+    "weight_grams": 100,
+    "nutritional_info": {
+      "energy_kcal": 532,
+      "proteins_grams": 6.3,
+      "fats_grams": 33.4,
+      "carbohydrates_grams": 52.7
+    },
+    "shelf_life_days": 365
+  },
+  {
+    "id": 8,
+    "name": {
+      "ru": "Казахстанский (Жаңа Ерке)",
+      "kk": "Қазақстандық (Жаңа Ерке)",
+      "en": "Kazakhstansky (Zhanga Yerke)",
+      "zh": "哈萨克斯坦牌 (Жаңа Ерке)"
+    },
+    "category_id": 1,
+    "subcategory_id": 3,
+    "img": "./images/chocolate-kazakhstan-pen.jpg",
+    "composition": {
+      "ru": "Сахар, какао тёртое, какао масло, сыворотка молочная сухая, молоко цельное сухое, эмульгатор – лецитин соевый; усилитель вкуса и аромата – экстракт натуральной ванили.",
+      "kk": "Қант, үгітілген какао, какао майы, құрғақ сүт сарысуы, тұтас құрғақ сүт, эмульгатор – соя лецитині; дәм мен хош итін күшейткіш – табиғи ваниль экстракты.",
+      "en": "Sugar, cocoa mass, cocoa butter, dry milk whey, whole milk powder, emulsifier – soy lecithin; flavor and aroma enhancer – natural vanilla extract.",
+      "zh": "糖，可可浆，可可脂，乳清粉，全脂奶粉，乳化剂 – 大豆卵磷脂；风味增强剂 – 天然香草提取物。"
+    },
+    "description": {
+      "ru": "Шоколад, изготовленный по классической технологии из высококачественных какао-бобов, с содержанием какао-продуктов не менее 45%.",
+      "kk": "Жоғары сапалы какао бұршақтарынан классикалық технология бойынша жасалған шоколад, какао өнімдерінің мөлшері кемінде 45%.",
+      "en": "Chocolate made using classic technology from high-quality cocoa beans, with a cocoa product content of at least 45%.",
+      "zh": "采用经典工艺，由高品质可可豆制成的巧克力，可可产品含量不低于45%。"
+    },
+    "package_type": {
+      "ru": "Картонный пенал 160 г",
+      "kk": "160 г қағаз қарындаш қорабы",
+      "en": "Cardboard case 160 g",
+      "zh": "纸盒装 160克"
+    },
+    "weight_grams": 160,
+    "nutritional_info": {
+      "energy_kcal": 532,
+      "proteins_grams": 6.3,
+      "fats_grams": 33.4,
+      "carbohydrates_grams": 52.7
+    },
+    "shelf_life_days": 365
+  },
+  {
+    "id": 9,
+    "name": {
+      "ru": "Казахстанский",
+      "kk": "Қазақстандық",
+      "en": "Kazakhstansky",
+      "zh": "哈萨克斯坦牌"
+    },
+    "category_id": 1,
+    "subcategory_id": 3,
+    "img": "./images/chocolate-kazakhstan-168.jpg",
+    "composition": {
+      "ru": "Сахар, какао тёртое, какао масло, сыворотка молочная сухая, молоко сухое цельное, эмульгатор: лецитин соевый; усилитель вкуса и аромата - экстракт натуральной ванили.",
+      "kk": "Қант, үгітілген какао, какао майы, құрғақ сүт сарысуы, тұтас құрғақ сүт, эмульгатор: соя лецитині; дәм мен хош итін күшейткіш - табиғи ваниль экстракты.",
+      "en": "Sugar, cocoa mass, cocoa butter, dry milk whey, whole milk powder, emulsifier: soy lecithin; flavor and aroma enhancer - natural vanilla extract.",
+      "zh": "糖，可可浆，可可脂，乳清粉，全脂奶粉，乳化剂：大豆卵磷脂；风味增强剂 - 天然香草提取物。"
+    },
+    "description": {
+      "ru": "Шоколад, изготовленный по классической технологии из высококачественных какао-бобов, с содержанием какао-продуктов не менее 45%.",
+      "kk": "Жоғары сапалы какао бұршақтарынан классикалық технология бойынша жасалған шоколад, какао өнімдерінің мөлшері кемінде 45%.",
+      "en": "Chocolate made using classic technology from high-quality cocoa beans, with a cocoa product content of at least 45%.",
+      "zh": "采用经典工艺，由高品质可可豆制成的巧克力，可可产品含量不低于45%。"
+    },
+    "package_type": {
+      "ru": "Пластиковая упаковка 168 г",
+      "kk": "168 г пластикалық қаптама",
+      "en": "Plastic package 168 g",
+      "zh": "塑料包装 168克"
+    },
+    "weight_grams": 168,
+    "nutritional_info": {
+      "energy_kcal": 532,
+      "proteins_grams": 6.3,
+      "fats_grams": 33.4,
+      "carbohydrates_grams": 52.7
+    },
+    "shelf_life_days": 365
+  },
+  {
+    "id": 10,
+    "name": {
+      "ru": "Sary-Arka со сгущённым молоком",
+      "kk": "Sary-Arka қойылған сүтпен",
+      "en": "Sary-Arka with condensed milk",
+      "zh": "Sary-Arka 炼乳味"
+    },
+    "category_id": 2,
+    "subcategory_id": 4,
+    "img": "./images/candy-saryarka-milk.jpg",
+    "composition": {
+      "ru": "Сахар, молоко сгущенное с сахаром, патока, какао тертое, какао масло, жиры растительные (пальмовое масло), какао порошок, влагоудерживающий агент – сорбитол; спирт этиловый, молоко цельное сухое, сыворотка молочная сухая, эмульгаторы: лецитин соевый, Е476, Е492; соль поваренная, коньяк, стабилизатор – инвертаза; антиокислитель-NovaSOL COF (аскорбиновая кислота, альфа-Токоферол); ароматизаторы - идентичные натуральным; усилитель вкуса и аромата-экстракт натуральной ванили.",
+      "kk": "Қант, қантпен қойылған сүт, патока, үгітілген какао, какао майы, өсімдік майлары (пальма майы), какао ұнтағы, ылғал ұстағыш агент – сорбитол; этил спирті, тұтас құрғақ сүт, құрғақ сүт сарысуы, эмульгаторлар: соя лецитині, Е476, Е492; ас тұзы, коньяк, тұрақтандырғыш – инвертаза; антиоксидант-NovaSOL COF (аскорбин қышқылы, альфа-токоферол); хош итін бергіштер - табиғиға сәйкес; дәм мен хош итін күшейткіш-табиғи ваниль экстракты.",
+      "en": "Sugar, sweetened condensed milk, molasses, cocoa mass, cocoa butter, vegetable fats (palm oil), cocoa powder, humectant – sorbitol; ethyl alcohol, whole milk powder, dry milk whey, emulsifiers: soy lecithin, E476, E492; salt, cognac, stabilizer – invertase; antioxidant-NovaSOL COF (ascorbic acid, alpha-Tocopherol); flavorings - identical to natural; flavor and aroma enhancer-natural vanilla extract.",
+      "zh": "糖，甜炼乳，糖浆，可可浆，可可脂，植物油（棕榈油），可可粉，保湿剂 – 山梨糖醇；乙醇，全脂奶粉，乳清粉，乳化剂：大豆卵磷脂，E476，E492；盐，白兰地，稳定剂 – 转化酶；抗氧化剂-NovaSOL COF（抗坏血酸，α-生育酚）；食用香料 - 天然等同；风味增强剂 - 天然香草提取物。"
+    },
+    "description": {
+      "ru": "Глазированная шоколадной глазурью конфета. Начинка из молочной помады с добавлением коньяка в оболочке из молочной помады с карамельно–ванильным ароматом с добавлением какао-порошка и спирта.",
+      "kk": "Шоколадты глазурьмен қапталған кәмпит. Коньяк қосылған сүтті помада іші, какао ұнтағы мен спирт қосылған карамельді-ванильді хош иісі бар сүтті помада қабығында.",
+      "en": "Candy glazed with chocolate glaze. Filling of milk fondant with added cognac in a shell of milk fondant with caramel-vanilla aroma and added cocoa powder and alcohol.",
+      "zh": "挂巧克力糖衣的糖果。夹心为添加了白兰地的牛奶软糖，外层是带有焦糖香草香气并添加了可可粉和酒精的牛奶软糖壳。"
+    },
+    "package_type": {
+      "ru": "Весовые",
+      "kk": "Салмақты",
+      "en": "Weighted",
+      "zh": "散装称重"
+    },
+    "weight_grams": null,
+    "nutritional_info": {
+      "energy_kcal": 389,
+      "proteins_grams": 2.5,
+      "fats_grams": 9.4,
+      "carbohydrates_grams": 77.6
+    },
+    "shelf_life_days": 240
+  },
+  {
+    "id": 11,
+    "name": {
+      "ru": "Гармония",
+      "kk": "Гармония",
+      "en": "Harmony",
+      "zh": "和谐"
+    },
+    "category_id": 2,
+    "subcategory_id": 4,
+    "img": "./images/candy-garmoniya.jpg",
+    "composition": {
+      "ru": "Сахар, какао тёртое, ядро кешью тёртое, какао масло, жиры растительные (пальмовое масло, соевое масло), эмульгаторы: лецитин соевый, E476, E492; соль поваренная, антиокислитель – NovaSOL COF (токоферол E307); ароматизаторы – идентичные натуральным; усилитель вкуса и аромата – ванилин.",
+      "kk": "Қант, үгітілген какао, үгітілген кешью ядросы, какао майы, өсімдік майлары (пальма майы, соя майы), эмульгаторлар: соя лецитині, E476, E492; ас тұзы, антиоксидант – NovaSOL COF (токоферол E307); хош итін бергіштер – табиғиға сәйкес; дәм мен хош итін күшейткіш – ванилин.",
+      "en": "Sugar, cocoa mass, ground cashew kernel, cocoa butter, vegetable fats (palm oil, soybean oil), emulsifiers: soy lecithin, E476, E492; salt, antioxidant – NovaSOL COF (tocopherol E307); flavorings – identical to natural; flavor and aroma enhancer – vanillin.",
+      "zh": "糖，可可浆，腰果仁碎，可可脂，植物油（棕榈油，豆油），乳化剂：大豆卵磷脂，E476，E492；盐，抗氧化剂 – NovaSOL COF（生育酚 E307）；食用香料 – 天然等同；风味增强剂 – 香兰素。"
+    },
+    "description": {
+      "ru": "С кремово-ореховой начинкой на основе ореха кешью, с ароматом ванили и фундука.",
+      "kk": "Кешью жаңғағы негізіндегі кремді-жаңғақты іші бар, ваниль мен фундук хош иісімен.",
+      "en": "With a creamy-nut filling based on cashew nuts, with the aroma of vanilla and hazelnuts.",
+      "zh": "以腰果为基础的奶油坚果夹心，带有香草和榛子香气。"
+    },
+    "package_type": {
+      "ru": "Весовые",
+      "kk": "Салмақты",
+      "en": "Weighted",
+      "zh": "散装称重"
+    },
+    "weight_grams": null,
+    "nutritional_info": {
+      "energy_kcal": 551,
+      "proteins_grams": 4.8,
+      "fats_grams": 35.2,
+      "carbohydrates_grams": 56.4
+    },
+    "shelf_life_days": 240
+  },
+  {
+    "id": 12,
+    "name": {
+      "ru": "Алтын құм",
+      "kk": "Алтын құм",
+      "en": "Altyn Kum",
+      "zh": "金色沙丘"
+    },
+    "category_id": 2,
+    "subcategory_id": 5,
+    "img": "./images/candy-altyn-kum.jpg",
+    "composition": {
+      "ru": "Сахар, жиры растительные (пальмовое масло), ядро миндаля тёртое, какао тёртое, мука пшеничная, какао порошок, какао масло, эмульгаторы: лецитин соевый, Е476, Е492; масло сливочное, крахмал кукурузный, порошок яичный, соль поваренная, разрыхлители: карбонат аммония, сода пищевая; антиокислитель – NovaSOL COF (токоферол E307); ароматизатор – идентичный натуральному; усилитель вкуса и аромата – ванилин; фермент (протеаза).",
+      "kk": "Қант, өсімдік майлары (пальма майы), үгітілген бадам ядросы, үгітілген какао, бидай ұны, какао ұнтағы, какао майы, эмульгаторлар: соя лецитині, Е476, Е492; сары май, жүгері крахмалы, жұмыртқа ұнтағы, ас тұзы, көтергіштер: аммоний карбонаты, ас содасы; антиоксидант – NovaSOL COF (токоферол E307); хош итін бергіш – табиғиға сәйкес; дәм мен хош итін күшейткіш – ванилин; фермент (протеаза).",
+      "en": "Sugar, vegetable fats (palm oil), ground almond kernel, cocoa mass, wheat flour, cocoa powder, cocoa butter, emulsifiers: soy lecithin, E476, E492; butter, corn starch, egg powder, salt, leavening agents: ammonium carbonate, baking soda; antioxidant – NovaSOL COF (tocopherol E307); flavoring – identical to natural; flavor and aroma enhancer – vanillin; enzyme (protease).",
+      "zh": "糖，植物油（棕榈油），杏仁碎，可可浆，小麦粉，可可粉，可可脂，乳化剂：大豆卵磷脂，E476，E492；黄油，玉米淀粉，蛋粉，盐，膨松剂：碳酸铵，碳酸氢钠；抗氧化剂 – NovaSOL COF（生育酚 E307）；食用香料 – 天然等同；风味增强剂 – 香兰素；酶（蛋白酶）。"
+    },
+    "description": {
+      "ru": "Шоколадное пралине на основе орехов миндаля, какао масла и какао тертого, с добавлением сливочного масла, хрустящей вафельной крошки и ароматом ванили.",
+      "kk": "Бадам жаңғағы, какао майы және үгітілген какао негізіндегі шоколадты пралине, сары май, қытырлақ вафельдік қоқыс және ваниль хош иісі қосылған.",
+      "en": "Chocolate praline based on almonds, cocoa butter and cocoa mass, with the addition of butter, crispy wafer crumbs and vanilla aroma.",
+      "zh": "以杏仁、可可脂和可可浆为基础的巧克力果仁糖，添加了黄油、酥脆的华夫饼干碎和香草香气。"
+    },
+    "package_type": {
+      "ru": "Весовые",
+      "kk": "Салмақты",
+      "en": "Weighted",
+      "zh": "散装称重"
+    },
+    "weight_grams": null,
+    "nutritional_info": {
+      "energy_kcal": 522,
+      "proteins_grams": 5.8,
+      "fats_grams": 30.1,
+      "carbohydrates_grams": 59.8
+    },
+    "shelf_life_days": 180
+  },
+  {
+    "id": 13,
+    "name": {
+      "ru": "Маки Алатау",
+      "kk": "Маки Алатау",
+      "en": "Maki Alatau",
+      "zh": "麦基 阿拉套"
+    },
+    "category_id": 2,
+    "subcategory_id": 5,
+    "img": "./images/candy-maki-alatau.jpg",
+    "composition": {
+      "ru": "Сахар, какао масло, ядро кешью тёртое, мука пшеничная, какао тёртое, какао порошок, патока, жир растительный (пальмовое масло), эмульгаторы: лецитин соевый, Е476, Е492; крахмал кукурузный, порошок яичный, соль поваренная, разрыхлители: сода пищевая, карбонат аммония; антиокислитель – NovaSOL COF (токоферол E307); ароматизатор – идентичный натуральному; усилитель вкуса и аромата – ванилин; фермент (протеаза).",
+      "kk": "Қант, какао майы, үгітілген кешью ядросы, бидай ұны, үгітілген какао, какао ұнтағы, патока, өсімдік майы (пальма майы), эмульгаторлар: соя лецитині, Е476, Е492; жүгері крахмалы, жұмыртқа ұнтағы, ас тұзы, көтергіштер: ас содасы, аммоний карбонаты; антиоксидант – NovaSOL COF (токоферол E307); хош итін бергіш – табиғиға сәйкес; дәм мен хош итін күшейткіш – ванилин; фермент (протеаза).",
+      "en": "Sugar, cocoa butter, ground cashew kernel, wheat flour, cocoa mass, cocoa powder, molasses, vegetable fat (palm oil), emulsifiers: soy lecithin, E476, E492; corn starch, egg powder, salt, leavening agents: baking soda, ammonium carbonate; antioxidant – NovaSOL COF (tocopherol E307); flavoring – identical to natural; flavor and aroma enhancer – vanillin; enzyme (protease).",
+      "zh": "糖，可可脂，腰果仁碎，小麦粉，可可浆，可可粉，糖浆，植物油（棕榈油），乳化剂：大豆卵磷脂，E476，E492；玉米淀粉，蛋粉，盐，膨松剂：碳酸氢钠，碳酸铵；抗氧化剂 – NovaSOL COF（生育酚 E307）；食用香料 – 天然等同；风味增强剂 – 香兰素；酶（蛋白酶）。"
+    },
+    "description": {
+      "ru": "Нежное пралине на основе орехов кешью и какао масла, с добавлением какао тертого и карамельной крошки.",
+      "kk": "Кешью жаңғағы мен какао майы негізіндегі нәзік пралине, үгітілген какао және карамельдік қоқыс қосылған.",
+      "en": "Delicate praline based on cashew nuts and cocoa butter, with the addition of cocoa mass and caramel crumbs.",
+      "zh": "以腰果和可可脂为基础的细腻果仁糖，添加了可可浆和焦糖碎。"
+    },
+    "package_type": {
+      "ru": "Весовые",
+      "kk": "Салмақты",
+      "en": "Weighted",
+      "zh": "散装称重"
+    },
+    "weight_grams": null,
+    "nutritional_info": {
+      "energy_kcal": 519,
+      "proteins_grams": 7.5,
+      "fats_grams": 29.6,
+      "carbohydrates_grams": 57.3
+    },
+    "shelf_life_days": 180
+  },
+  {
+    "id": 14,
+    "name": {
+      "ru": "Маска",
+      "kk": "Маска",
+      "en": "Maska",
+      "zh": "面具"
+    },
+    "category_id": 2,
+    "subcategory_id": 5,
+    "img": "./images/candy-maska.jpg",
+    "composition": {
+      "ru": "Сахар, жиры растительные (пальмовое масло, соевое масло), ядро кешью тёртое, какао тёртое, сыворотка молочная сухая, молоко цельное сухое, какао масло, какао порошок, эмульгаторы: лецитин соевый, Е476, Е492; антиокислитель – NovaSOL COF (токоферол Е307); ароматизатор – идентичный натуральному.",
+      "kk": "Қант, өсімдік майлары (пальма майы, соя майы), үгітілген кешью ядросы, үгітілген какао, құрғақ сүт сарысуы, тұтас құрғақ сүт, какао майы, какао ұнтағы, эмульгаторлар: соя лецитині, Е476, Е492; антиоксидант – NovaSOL COF (токоферол Е307); хош итін бергіш – табиғиға сәйкес.",
+      "en": "Sugar, vegetable fats (palm oil, soybean oil), ground cashew kernel, cocoa mass, dry milk whey, whole milk powder, cocoa butter, cocoa powder, emulsifiers: soy lecithin, E476, E492; antioxidant – NovaSOL COF (tocopherol E307); flavoring – identical to natural.",
+      "zh": "糖，植物油（棕榈油，豆油），腰果仁碎，可可浆，乳清粉，全脂奶粉，可可脂，可可粉，乳化剂：大豆卵磷脂，E476，E492；抗氧化剂 – NovaSOL COF（生育酚 E307）；食用香料 – 天然等同。"
+    },
+    "description": {
+      "ru": "Нежное молочное пралине на основе орехов кешью, с добавлением какао порошка, с ванильным ароматом.",
+      "kk": "Кешью жаңғағы негізіндегі нәзік сүтті пралине, какао ұнтағы қосылған, ваниль хош иісімен.",
+      "en": "Delicate milk praline based on cashew nuts, with the addition of cocoa powder, with vanilla aroma.",
+      "zh": "以腰果为基础的细腻牛奶果仁糖，添加了可可粉，带有香草香气。"
+    },
+    "package_type": {
+      "ru": "Весовые",
+      "kk": "Салмақты",
+      "en": "Weighted",
+      "zh": "散装称重"
+    },
+    "weight_grams": null,
+    "nutritional_info": {
+      "energy_kcal": 520,
+      "proteins_grams": 6.9,
+      "fats_grams": 29.7,
+      "carbohydrates_grams": 57.7
+    },
+    "shelf_life_days": 180
+  },
+  {
+    "id": 15,
+    "name": {
+      "ru": "Әсем",
+      "kk": "Әсем",
+      "en": "Asem",
+      "zh": "美丽"
+    },
+    "category_id": 2,
+    "subcategory_id": 6,
+    "img": "./images/candy-asem.jpg",
+    "composition": {
+      "ru": "Сахар, какао тёртое, какао масло, молоко сгущённое с сахаром, патока, масло сливочное, спирт этиловый, эмульгаторы: лецитин соевый, Е471, Е476, Е492; соль поваренная, стабилизатор – инвертаза; коньяк, ароматизаторы – идентичные натуральным; усилитель вкуса и аромата – экстракт натуральной ванили.",
+      "kk": "Қант, үгітілген какао, какао майы, қантпен қойылған сүт, патока, сары май, этил спирті, эмульгаторлар: соя лецитині, Е471, Е476, Е492; ас тұзы, тұрақтандырғыш – инвертаза; коньяк, хош итін бергіштер – табиғиға сәйкес; дәм мен хош итін күшейткіш – табиғи ваниль экстракты.",
+      "en": "Sugar, cocoa mass, cocoa butter, sweetened condensed milk, molasses, butter, ethyl alcohol, emulsifiers: soy lecithin, E471, E476, E492; salt, stabilizer – invertase; cognac, flavorings – identical to natural; flavor and aroma enhancer – natural vanilla extract.",
+      "zh": "糖，可可浆，可可脂，甜炼乳，糖浆，黄油，乙醇，乳化剂：大豆卵磷脂，E471，E476，E492；盐，稳定剂 – 转化酶；白兰地，食用香料 – 天然等同；风味增强剂 – 天然香草提取物。"
+    },
+    "description": {
+      "ru": "Шоколадная конфета с помадно-сливочной начинкой – крем-брюле.",
+      "kk": "Помадалы-кремді іші – крем-брюле бар шоколадты кәмпит.",
+      "en": "Chocolate candy with fondant-creamy filling – creme brulee.",
+      "zh": "巧克力糖果，夹心为软糖奶油馅 – 焦糖布丁味。"
+    },
+    "package_type": {
+      "ru": "Весовые",
+      "kk": "Салмақты",
+      "en": "Weighted",
+      "zh": "散装称重"
+    },
+    "weight_grams": null,
+    "nutritional_info": {
+      "energy_kcal": 453,
+      "proteins_grams": 2.7,
+      "fats_grams": 20.9,
+      "carbohydrates_grams": 67.0
+    },
+    "shelf_life_days": 300
+  },
+  {
+    "id": 16,
+    "name": {
+      "ru": "Рахат шоколадно-ореховая паста",
+      "kk": "Рахат шоколадты-жаңғақты паста",
+      "en": "Rakhat chocolate-nut spread",
+      "zh": "Rakhat 巧克力坚果酱"
+    },
+    "category_id": 3,
+    "subcategory_id": 7,
+    "img": "./images/paste-rahat-findik.jpg",
+    "composition": {
+      "ru": "Сахар, жир растительный, ядро фундука тертое, какао порошок, сыворотка молочная сухая, эмульгатор – лецитин соевый; ароматизатор – идентичный натуральному; усилитель вкуса и аромата – ванилин.",
+      "kk": "Қант, өсімдік майы, үгітілген фундук ядросы, какао ұнтағы, құрғақ сүт сарысуы, эмульгатор – соя лецитині; хош итін бергіш – табиғиға сәйкес; дәм мен хош итін күшейткіш – ванилин.",
+      "en": "Sugar, vegetable fat, ground hazelnut kernel, cocoa powder, dry milk whey, emulsifier – soy lecithin; flavoring – identical to natural; flavor and aroma enhancer – vanillin.",
+      "zh": "糖，植物油，榛子仁碎，可可粉，乳清粉，乳化剂 – 大豆卵磷脂；食用香料 – 天然等同；风味增强剂 – 香兰素。"
+    },
+    "description": {
+      "ru": "Шоколадный продукт на основе тертого ореха фундука с добавлением натурального какао — порошка и ванили.",
+      "kk": "Үгітілген фундук жаңғағы негізіндегі шоколадты өнім, табиғи какао ұнтағы және ваниль қосылған.",
+      "en": "Chocolate product based on ground hazelnuts with the addition of natural cocoa powder and vanilla.",
+      "zh": "以榛子碎为基础，添加了天然可可粉和香草的巧克力产品。"
+    },
+    "package_type": {
+      "ru": "Банка 470 г",
+      "kk": "470 г банка",
+      "en": "Jar 470 g",
+      "zh": "罐装 470克"
+    },
+    "weight_grams": 470,
+    "nutritional_info": {
+      "energy_kcal": 555,
+      "proteins_grams": 5.4,
+      "fats_grams": 36.3,
+      "carbohydrates_grams": 52.7
+    },
+    "shelf_life_days": 548
+  },
+  {
+    "id": 17,
+    "name": {
+      "ru": "Рахат шоколадно-арахисовая паста",
+      "kk": "Рахат шоколадты-жержаңғақты паста",
+      "en": "Rakhat chocolate-peanut spread",
+      "zh": "Rakhat 巧克力花生酱"
+    },
+    "category_id": 3,
+    "subcategory_id": 7,
+    "img": "./images/paste-rahat-peanut.jpg",
+    "composition": {
+      "ru": "Сахар, жиры растительные (пальмовое масло, рапсовое масло), арахис тертый, сыворотка молочная сухая, какао порошок, эмульгатор – лецитин соевый; ядро миндаля тертое, ароматизатор – идентичный натуральному; усилитель вкуса и аромата – ванилин.",
+      "kk": "Қант, өсімдік майлары (пальма майы, рапс майы), үгітілген жержаңғақ, құрғақ сүт сарысуы, какао ұнтағы, эмульгатор – соя лецитині; үгітілген бадам ядросы, хош итін бергіш – табиғиға сәйкес; дәм мен хош итін күшейткіш – ванилин.",
+      "en": "Sugar, vegetable fats (palm oil, rapeseed oil), ground peanuts, dry milk whey, cocoa powder, emulsifier – soy lecithin; ground almond kernel, flavoring – identical to natural; flavor and aroma enhancer – vanillin.",
+      "zh": "糖，植物油（棕榈油，菜籽油），花生碎，乳清粉，可可粉，乳化剂 – 大豆卵磷脂；杏仁碎，食用香料 – 天然等同；风味增强剂 – 香兰素。"
+    },
+    "description": {
+      "ru": "Шоколадный продукт на основе какао-порошка и тертого арахиса с добавлением ванили.",
+      "kk": "Какао ұнтағы және үгітілген жержаңғақ негізіндегі шоколадты өнім, ваниль қосылған.",
+      "en": "Chocolate product based on cocoa powder and ground peanuts with the addition of vanilla.",
+      "zh": "以可可粉和花生碎为基础，添加了香草的巧克力产品。"
+    },
+    "package_type": {
+      "ru": "Банка 470 г",
+      "kk": "470 г банка",
+      "en": "Jar 470 g",
+      "zh": "罐装 470克"
+    },
+    "weight_grams": 470,
+    "nutritional_info": {
+      "energy_kcal": 544,
+      "proteins_grams": 7.1,
+      "fats_grams": 34.6,
+      "carbohydrates_grams": 52.0
+    },
+    "shelf_life_days": 548
+  },
+  {
+    "id": 18,
+    "name": {
+      "ru": "Южное",
+      "kk": "Южное",
+      "en": "Yuzhnoye",
+      "zh": "南方"
+    },
+    "category_id": 4,
+    "subcategory_id": 8,
+    "img": "./images/cookie-yuzhnoye.jpg",
+    "composition": {
+      "ru": "Мука пшеничная фортифицированная, сахар, жир растительный (пальмовое масло), крахмал кукурузный, порошок яичный, соль поваренная, разрыхлители: сода пищевая, карбонат аммония; эмульгатор – лецитин соевый; фермент (протеаза), ароматизатор – идентичный натуральному.",
+      "kk": "Фортификацияланған бидай ұны, қант, өсімдік майы (пальма майы), жүгері крахмалы, жұмыртқа ұнтағы, ас тұзы, көтергіштер: ас содасы, аммоний карбонаты; эмульгатор – соя лецитині; фермент (протеаза), хош итін бергіш – табиғиға сәйкес.",
+      "en": "Fortified wheat flour, sugar, vegetable fat (palm oil), corn starch, egg powder, salt, leavening agents: baking soda, ammonium carbonate; emulsifier – soy lecithin; enzyme (protease), flavoring – identical to natural.",
+      "zh": "强化小麦粉，糖，植物油（棕榈油），玉米淀粉，蛋粉，盐，膨松剂：碳酸氢钠，碳酸铵；乳化剂 – 大豆卵磷脂；酶（蛋白酶），食用香料 – 天然等同。"
+    },
+    "description": {
+      "ru": "Печенье с апельсиновым ароматом.",
+      "kk": "Апельсин хош иісі бар печенье.",
+      "en": "Cookie with orange aroma.",
+      "zh": "带有橙子香气的饼干。"
+    },
+    "package_type": {
+      "ru": "Полипропиленовая пачка, 185г / весовое",
+      "kk": "Полипропиленді пачка, 185г / салмақты",
+      "en": "Polypropylene pack, 185g / weighted",
+      "zh": "聚丙烯包装，185克 / 散装称重"
+    },
+    "weight_grams": 185,
+    "nutritional_info": {
+      "energy_kcal": 437,
+      "proteins_grams": 7.4,
+      "fats_grams": 15.3,
+      "carbohydrates_grams": 67.1
+    },
+    "shelf_life_days": 270
+  },
+  {
+    "id": 19,
+    "name": {
+      "ru": "Яблочко",
+      "kk": "Яблочко",
+      "en": "Yablochko",
+      "zh": "小苹果"
+    },
+    "category_id": 4,
+    "subcategory_id": 9,
+    "img": "./images/cookie-yablochko.jpg",
+    "composition": {
+      "ru": "Мука пшеничная фортифицированная, сахар, жир растительный (пальмовое масло), крахмал кукурузный, разрыхлители: сода пищевая, карбонат аммония; соль поваренная, эмульгатор – лецитин соевый; антиокислитель – пиросульфит натрия; усилитель вкуса и аромата – ванилин; фермент (протеаза).",
+      "kk": "Фортификацияланған бидай ұны, қант, өсімдік майы (пальма майы), жүгері крахмалы, көтергіштер: ас содасы, аммоний карбонаты; ас тұзы, эмульгатор – соя лецитині; антиоксидант – натрий пиросульфиті; дәм мен хош итін күшейткіш – ванилин; фермент (протеаза).",
+      "en": "Fortified wheat flour, sugar, vegetable fat (palm oil), corn starch, leavening agents: baking soda, ammonium carbonate; salt, emulsifier – soy lecithin; antioxidant – sodium metabisulfite; flavor and aroma enhancer – vanillin; enzyme (protease).",
+      "zh": "强化小麦粉，糖，植物油（棕榈油），玉米淀粉，膨松剂：碳酸氢钠，碳酸铵；盐，乳化剂 – 大豆卵磷脂；抗氧化剂 – 焦亚硫酸钠；风味增强剂 – 香兰素；酶（蛋白酶）。"
+    },
+    "description": {
+      "ru": "Печенье с оригинальным сахарно-жировым составом.",
+      "kk": "Түпнұсқа қант-май құрамы бар печенье.",
+      "en": "Cookie with an original sugar-fat composition.",
+      "zh": "具有独特糖脂配方的饼干。"
+    },
+    "package_type": {
+      "ru": "Полипропиленовый пакет, 350, 500г",
+      "kk": "Полипропиленді пакет, 350, 500г",
+      "en": "Polypropylene bag, 350, 500g",
+      "zh": "聚丙烯袋，350, 500克"
+    },
+    "weight_grams": null,
+    "nutritional_info": {
+      "energy_kcal": 427,
+      "proteins_grams": 7.3,
+      "fats_grams": 13.6,
+      "carbohydrates_grams": 68.8
+    },
+    "shelf_life_days": 270
+  },
+  {
+    "id": 20,
+    "name": {
+      "ru": "Детское печенье",
+      "kk": "Балалар печеньесі",
+      "en": "Children's cookies",
+      "zh": "儿童饼干"
+    },
+    "category_id": 4,
+    "subcategory_id": 9,
+    "img": "./images/cookie-detskoye.jpg",
+    "composition": {
+      "ru": "Мука пшеничная фортифицированная, сахар, жир растительный (пальмовое масло), крахмал кукурузный, разрыхлители: сода пищевая, карбонат аммония; порошок яичный, соль поваренная, эмульгатор – лецитин соевый; антиокислитель – пиросульфит натрия; усилитель вкуса и аромата – ванилин; фермент (протеаза).",
+      "kk": "Фортификацияланған бидай ұны, қант, өсімдік майы (пальма майы), жүгері крахмалы, көтергіштер: ас содасы, амморий карбонаты; жұмыртқа ұнтағы, ас тұзы, эмульгатор – соя лецитині; антиоксидант – натрий пиросульфиті; дәм мен хош итін күшейткіш – ванилин; фермент (протеаза).",
+      "en": "Fortified wheat flour, sugar, vegetable fat (palm oil), corn starch, leavening agents: baking soda, ammonium carbonate; egg powder, salt, emulsifier – soy lecithin; antioxidant – sodium metabisulfite; flavor and aroma enhancer – vanillin; enzyme (protease).",
+      "zh": "强化小麦粉，糖，植物油（棕榈油），玉米淀粉，膨松剂：碳酸氢钠，碳酸铵；蛋粉，盐，乳化剂 – 大豆卵磷脂；抗氧化剂 – 焦亚硫酸钠；风味增强剂 – 香兰素；酶（蛋白酶）。"
+    },
+    "description": {
+      "ru": "Печенье с оригинальным сахарно-жировым составом.",
+      "kk": "Түпнұсқа қант-май құрамы бар печенье.",
+      "en": "Cookie with an original sugar-fat composition.",
+      "zh": "具有独特糖脂配方的饼干。"
+    },
+    "package_type": {
+      "ru": "Весовое",
+      "kk": "Салмақты",
+      "en": "Weighted",
+      "zh": "散装称重"
+    },
+    "weight_grams": null,
+    "nutritional_info": {
+      "energy_kcal": 409,
+      "proteins_grams": 8.0,
+      "fats_grams": 10.1,
+      "carbohydrates_grams": 71.2
+    },
+    "shelf_life_days": 180
+  },
+  {
+    "id": 21,
+    "name": {
+      "ru": "Әсем вафли",
+      "kk": "Әсем вафли",
+      "en": "Asem wafers",
+      "zh": "美丽华夫饼"
+    },
+    "category_id": 5,
+    "subcategory_id": 10,
+    "img": "./images/waffle-asem.jpg",
+    "composition": {
+      "ru": "Сахар, мука пшеничная фортифицированная, жиры растительные (пальмовое масло), какао порошок, молоко цельное сухое, крахмал кукурузный, порошок яичный, эмульгатор -лецитин соевый; соль поваренная, разрыхлители: карбонат аммония, сода пищевая; ароматизатор- идентичный натуральному; фермент (протеаза).",
+      "kk": "Қант, фортификацияланған бидай ұны, өсімдік майлары (пальма майы), какао ұнтағы, тұтас құрғақ сүт, жүгері крахмалы, жұмыртқа ұнтағы, эмульгатор - соя лецитині; ас тұзы, көтергіштер: аммоний карбонаты, ас содасы; хош итін бергіш- табиғиға сәйкес; фермент (протеаза).",
+      "en": "Sugar, fortified wheat flour, vegetable fats (palm oil), cocoa powder, whole milk powder, corn starch, egg powder, emulsifier - soy lecithin; salt, leavening agents: ammonium carbonate, baking soda; flavoring- identical to natural; enzyme (protease).",
+      "zh": "糖，强化小麦粉，植物油（棕榈油），可可粉，全脂奶粉，玉米淀粉，蛋粉，乳化剂 - 大豆卵磷脂；盐，膨松剂：碳酸铵，碳酸氢钠；食用香料 - 天然等同；酶（蛋白酶）。"
+    },
+    "description": {
+      "ru": "Три слоя вафельных листов, между которыми молочная начинка с какао порошком, с легким ванильным ароматом.",
+      "kk": "Үш қабат вафельдік парақтар, олардың арасында какао ұнтағы бар сүтті іші, жеңіл ваниль хош иісімен.",
+      "en": "Three layers of wafer sheets, between which there is a milk filling with cocoa powder, with a light vanilla aroma.",
+      "zh": "三层华夫饼片，中间夹有含可可粉的牛奶馅料，带有淡雅的香草香气。"
+    },
+    "package_type": {
+      "ru": "Полипропиленовая пачка, 110г",
+      "kk": "Полипропиленді пачка, 110г",
+      "en": "Polypropylene pack, 110g",
+      "zh": "聚丙烯包装，110克"
+    },
+    "weight_grams": 110,
+    "nutritional_info": {
+      "energy_kcal": 519,
+      "proteins_grams": 4.8,
+      "fats_grams": 28.5,
+      "carbohydrates_grams": 62.2
+    },
+    "shelf_life_days": 240
+  },
+  {
+    "id": 22,
+    "name": {
+      "ru": "Вафли сливочные",
+      "kk": "Кремді вафли",
+      "en": "Creamy wafers",
+      "zh": "奶油华夫饼"
+    },
+    "category_id": 5,
+    "subcategory_id": 10,
+    "img": "./images/waffle-cream.jpg",
+    "composition": {
+      "ru": "Мука пшеничная фортифицированная, сахар, жиры растительные (пальмовое масло), молоко цельное сухое, сыворотка молочная сухая, крахмал кукурузный, порошок яичный, эмульгатор – лецитин соевый; соль поваренная, разрыхлители: карбонат аммония, сода пищевая; ароматизаторы – идентичные натуральным; фермент (протеаза).",
+      "kk": "Фортификацияланған бидай ұны, қант, өсімдік майлары (пальма майы), тұтас құрғақ сүт, құрғақ сүт сарысуы, жүгері крахмалы, жұмыртқа ұнтағы, эмульгатор – соя лецитині; ас тұзы, көтергіштер: аммоний карбонаты, ас содасы; хош итін бергіштер – табиғиға сәйкес; фермент (протеаза).",
+      "en": "Fortified wheat flour, sugar, vegetable fats (palm oil), whole milk powder, dry milk whey, corn starch, egg powder, emulsifier – soy lecithin; salt, leavening agents: ammonium carbonate, baking soda; flavorings – identical to natural; enzyme (protease).",
+      "zh": "强化小麦粉，糖，植物油（棕榈油），全脂奶粉，乳清粉，玉米淀粉，蛋粉，乳化剂 – 大豆卵磷脂；盐，膨松剂：碳酸铵，碳酸氢钠；食用香料 – 天然等同；酶（蛋白酶）。"
+    },
+    "description": {
+      "ru": "Вафли состоят из трех слоев вафельных листов переслоенных сливочной начинкой.",
+      "kk": "Вафли үш қабат вафельдік парақтардан тұрады, олардың арасы кремді ішпен толтырылған.",
+      "en": "Wafers consist of three layers of wafer sheets layered with creamy filling.",
+      "zh": "华夫饼由三层华夫饼片组成，中间夹有奶油馅料。"
+    },
+    "package_type": {
+      "ru": "Весовые, в термопленке",
+      "kk": "Салмақты, термопленкада",
+      "en": "Weighted, in thermofilm",
+      "zh": "散装称重，热缩膜包装"
+    },
+    "weight_grams": null,
+    "nutritional_info": {
+      "energy_kcal": 523,
+      "proteins_grams": 6.3,
+      "fats_grams": 29.5,
+      "carbohydrates_grams": 58.9
+    },
+    "shelf_life_days": 240
+  },
+  {
+    "id": 23,
+    "name": {
+      "ru": "Рахат шоколадно-сливочные вафли",
+      "kk": "Рахат шоколадты-кремді вафли",
+      "en": "Rakhat chocolate-cream wafers",
+      "zh": "Rakhat 巧克力奶油华夫饼"
+    },
+    "category_id": 5,
+    "subcategory_id": 10,
+    "img": "./images/waffle-rahat-choco-cream.jpg",
+    "composition": {
+      "ru": "Мука пшеничная фортифицированная, сахар, жиры растительные (пальмовое масло), молоко сухое обезжиренное, сыворотка молочная сухая, жир молочный, какао порошок, крахмал кукурузный, эмульгатор – лецитин соевый; соль поваренная, разрыхлители: карбонат аммония, сода пищевая; порошок яичный ароматизаторы – идентичные натуральным; краситель пищевой – Е150d; фермент (протеаза).",
+      "kk": "Фортификацияланған бидай ұны, қант, өсімдік майлары (пальма майы), майсыздандырылған құрғақ сүт, құрғақ сүт сарысуы, сүт майы, какао ұнтағы, жүгері крахмалы, эмульгатор – соя лецитині; ас тұзы, көтергіштер: аммоний карбонаты, ас содасы; жұмыртқа ұнтағы, хош итін бергіштер – табиғиға сәйкес; тағам бояғышы – Е150d; фермент (протеаза).",
+      "en": "Fortified wheat flour, sugar, vegetable fats (palm oil), skimmed milk powder, dry milk whey, milk fat, cocoa powder, corn starch, emulsifier – soy lecithin; salt, leavening agents: ammonium carbonate, baking soda; egg powder, flavorings – identical to natural; food color – Е150d; enzyme (protease).",
+      "zh": "强化小麦粉，糖，植物油（棕榈油），脱脂奶粉，乳清粉，乳脂，可可粉，玉米淀粉，乳化剂 – 大豆卵磷脂；盐，膨松剂：碳酸铵，碳酸氢钠；蛋粉，食用香料 – 天然等同；食用色素 – Е150d；酶（蛋白酶）。"
+    },
+    "description": {
+      "ru": "Вафли состоят из четырех слоев шоколадных вафельных листов и трех слоев жировой сливочной начинки.",
+      "kk": "Вафли төрт қабат шоколадты вафельдік парақтардан және үш қабат майлы кремді іштен тұрады.",
+      "en": "Wafers consist of four layers of chocolate wafer sheets and three layers of fatty creamy filling.",
+      "zh": "华夫饼由四层巧克力华夫饼片和三层油脂奶油馅料组成。"
+    },
+    "package_type": {
+      "ru": "Полипропиленовая пачка 400г",
+      "kk": "Полипропиленді пачка 400г",
+      "en": "Polypropylene pack 400g",
+      "zh": "聚丙烯包装 400克"
+    },
+    "weight_grams": 400,
+    "nutritional_info": {
+      "energy_kcal": 512,
+      "proteins_grams": 7.5,
+      "fats_grams": 27.8,
+      "carbohydrates_grams": 59.1
+    },
+    "shelf_life_days": 365
+  },
+  {
+    "id": 24,
+    "name": {
+      "ru": "Золотой орешек",
+      "kk": "Алтын жаңғақ",
+      "en": "Golden nut",
+      "zh": "金色坚果"
+    },
+    "category_id": 6,
+    "subcategory_id": 11,
+    "img": "./images/dragee-golden-nut.jpg",
+    "composition": {
+      "ru": "Ядро арахиса, мука пшеничная фортифицированная, сахар, патока, жир растительный (пальмовое масло), крахмал кукурузный, разрыхлитель – сода пищевая; соль поваренная, регулятор кислотности – кислота лимонная; эмульгатор – лецитин соевый.",
+      "kk": "Жержаңғақ ядросы, фортификацияланған бидай ұны, қант, патока, өсімдік майы (пальма майы), жүгері крахмалы, көтергіш – ас содасы; ас тұзы, қышқылдық реттегіш – лимон қышқылы; эмульгатор – соя лецитині.",
+      "en": "Peanut kernel, fortified wheat flour, sugar, molasses, vegetable fat (palm oil), corn starch, leavening agent – baking soda; salt, acidity regulator – citric acid; emulsifier – soy lecithin.",
+      "zh": "花生仁，强化小麦粉，糖，糖浆，植物油（棕榈油），玉米淀粉，膨松剂 – 碳酸氢钠；盐，酸度调节剂 – 柠檬酸；乳化剂 – 大豆卵磷脂。"
+    },
+    "description": {
+      "ru": "Отборный арахис в оригинальной бисквитной оболочке.",
+      "kk": "Түпнұсқа бисквит қабығы бар таңдаулы жержаңғақ.",
+      "en": "Selected peanuts in an original biscuit shell.",
+      "zh": "精选花生，包裹着独特的饼干外衣。"
+    },
+    "package_type": {
+      "ru": "Полипропиленовый пакет, 100г",
+      "kk": "Полипропиленді пакет, 100г",
+      "en": "Polypropylene bag, 100g",
+      "zh": "聚丙烯袋，100克"
+    },
+    "weight_grams": 100,
+    "nutritional_info": {
+      "energy_kcal": 497,
+      "proteins_grams": 18.1,
+      "fats_grams": 26.7,
+      "carbohydrates_grams": 46.1
+    },
+    "shelf_life_days": 180
+  },
+  {
+    "id": 25,
+    "name": {
+      "ru": "Арахис в сахаре",
+      "kk": "Қанттағы жержаңғақ",
+      "en": "Peanuts in sugar",
+      "zh": "糖衣花生"
+    },
+    "category_id": 6,
+    "subcategory_id": 11,
+    "img": "./images/dragee-peanut-sugar.jpg",
+    "composition": {
+      "ru": "Сахар, арахис жареный, патока, агент антислеживающий – тальк; глазирователь – воск пчелиный; жиры растительные (пальмовое масло, кукурузное масло), ароматизатор – идентичный натуральному.",
+      "kk": "Қант, қуырылған жержаңғақ, патока, тұнбаландырмайтын агент – тальк; глазурьлеуші – ара балауызы; өсімдік майлары (пальма майы, жүгері майы), хош итін бергіш – табиғиға сәйкес.",
+      "en": "Sugar, roasted peanuts, molasses, anti-caking agent – talc; glazing agent – beeswax; vegetable fats (palm oil, corn oil), flavoring – identical to natural.",
+      "zh": "糖，烤花生，糖浆，抗结剂 – 滑石粉；上光剂 – 蜂蜡；植物油（棕榈油，玉米油），食用香料 – 天然等同。"
+    },
+    "description": {
+      "ru": "Отборный арахис в сахарной оболочке.",
+      "kk": "Қант қабығы бар таңдаулы жержаңғақ.",
+      "en": "Selected peanuts in a sugar shell.",
+      "zh": "精选花生，包裹着糖衣。"
+    },
+    "package_type": {
+      "ru": "Полипропиленовый пакет, 150г",
+      "kk": "Полипропиленді пакет, 150г",
+      "en": "Polypropylene bag, 150g",
+      "zh": "聚丙烯袋，150克"
+    },
+    "weight_grams": 150,
+    "nutritional_info": {
+      "energy_kcal": 471,
+      "proteins_grams": 12.8,
+      "fats_grams": 21.3,
+      "carbohydrates_grams": 60.0
+    },
+    "shelf_life_days": 180
+  },
+  {
+    "id": 26,
+    "name": {
+      "ru": "Виноград в сахаре",
+      "kk": "Қанттағы жүзім",
+      "en": "Grapes in sugar",
+      "zh": "糖衣葡萄干"
+    },
+    "category_id": 6,
+    "subcategory_id": 12,
+    "img": "./images/dragee-grape-sugar.jpg",
+    "composition": {
+      "ru": "Сахар, изюм, патока, регулятор кислотности – лимонная кислота; стабилизатор – инвертаза; агент антислеживающий – тальк; желеобразователь – агар; глазирователь – воск пчелиный; жиры растительные (пальмовое масло, кукурузное масло), ароматизатор – идентичный натуральному; красители пищевые: концентрат моркови и гибискуса; концентрат редиса, лимона и черной смородины; куркумин, Е141.",
+      "kk": "Қант, жүзім, патока, қышқылдық реттегіш – лимон қышқылы; тұрақтандырғыш – инвертаза; тұнбаландырмайтын агент – тальк; желелегіш – агар; глазурьлеуші – ара балауызы; өсімдік майлары (пальма майы, жүгері майы), хош итін бергіш – табиғиға сәйкес; тағам бояғыштары: сәбіз және гибискус концентраты; шалғам, лимон және қара қарақат концентраты; куркумин, Е141.",
+      "en": "Sugar, raisins, molasses, acidity regulator – citric acid; stabilizer – invertase; anti-caking agent – talc; gelling agent – agar; glazing agent – beeswax; vegetable fats (palm oil, corn oil), flavoring – identical to natural; food colors: carrot and hibiscus concentrate; radish, lemon and blackcurrant concentrate; curcumin, E141.",
+      "zh": "糖，葡萄干，糖浆，酸度调节剂 – 柠檬酸；稳定剂 – 转化酶；抗结剂 – 滑石粉；胶凝剂 – 琼脂；上光剂 – 蜂蜡；植物油（棕榈油，玉米油），食用香料 – 天然等同；食用色素：胡萝卜和木槿浓缩汁；萝卜、柠檬和黑加仑浓缩汁；姜黄素，E141。"
+    },
+    "description": {
+      "ru": "Изюм в сахарной оболочке.",
+      "kk": "Қант қабығы бар жүзім.",
+      "en": "Raisins in a sugar shell.",
+      "zh": "葡萄干，包裹着糖衣。"
+    },
+    "package_type": {
+      "ru": "Полипропиленовый пакет, 150г",
+      "kk": "Полипропиленді пакет, 150г",
+      "en": "Polypropylene bag, 150g",
+      "zh": "聚丙烯袋，150克"
+    },
+    "weight_grams": 150,
+    "nutritional_info": {
+      "energy_kcal": 336,
+      "proteins_grams": 0.6,
+      "fats_grams": 0.0,
+      "carbohydrates_grams": 87.6
+    },
+    "shelf_life_days": 180
+  }
+]
+
+}

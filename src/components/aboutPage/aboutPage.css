@@ -1,0 +1,236 @@
+.about-page {
+    background-color: #F3EDDD;
+    color: #47220F;
+    min-height: 100vh;
+    line-height: 1.6;
+    margin-top: 12vh;
+    margin: 12vh 15vw 0 15vw ;
+}
+
+.about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(71, 34, 15, 0.08);
+}
+
+.about-title {
+    text-align: center;
+    color: #47220F;
+    border-bottom: 3px solid #47220F;
+    font-weight: 700;
+}
+
+.about-section {
+    margin-bottom: 40px;
+    padding-bottom: 25px;
+    border-bottom: 1px dashed rgba(71, 34, 15, 0.5);
+}
+
+.about-section-title {
+    color: #47220F;
+    font-weight: 600;
+}
+
+.about-paragraph {
+    margin-bottom: 15px;
+    text-align: justify;
+    white-space: pre-line;
+}
+
+.about-slogan {
+    text-align: center;
+    margin-top: 50px;
+    color: rgba(71, 34, 15, 0.7);
+    font-style: italic;
+}
+
+/* Десктоп (1200px и больше) */
+@media (min-width: 1200px) {
+    .about-page {
+        padding: 60px 40px;
+    }
+    
+    .about-container {
+        padding: 50px;
+    }
+    
+    .about-title {
+        font-size: 2.8rem;
+        margin-bottom: 40px;
+        padding-bottom: 20px;
+    }
+    
+    .about-section-title {
+        font-size: 1.8rem;
+        margin-bottom: 25px;
+    }
+    
+    .about-paragraph {
+        font-size: 1.1rem;
+        line-height: 1.7;
+    }
+    
+    .about-slogan {
+        font-size: 1.3rem;
+    }
+}
+
+/* Планшет (768px - 1199px) */
+@media (min-width: 768px) and (max-width: 1199px) {
+    .about-page {
+        padding: 40px 30px;
+        margin-top: 10vh;
+    }
+    
+    .about-container {
+        padding: 35px;
+        max-width: 95%;
+        border-radius: 10px;
+    }
+    
+    .about-title {
+        font-size: 2.2rem;
+        margin-bottom: 30px;
+        padding-bottom: 15px;
+    }
+    
+    .about-section {
+        margin-bottom: 35px;
+        padding-bottom: 20px;
+    }
+    
+    .about-section-title {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+    
+    .about-paragraph {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+    
+    .about-slogan {
+        font-size: 1.1rem;
+        margin-top: 40px;
+    }
+}
+
+/* Телефон (до 767px) */
+@media (max-width: 767px) {
+    .about-page {
+        padding: 20px 15px;
+        margin-top: 8vh;
+    }
+    
+    .about-container {
+        padding: 25px 20px;
+        max-width: 100%;
+        border-radius: 8px;
+        box-shadow: 0 5px 15px rgba(71, 34, 15, 0.05);
+    }
+    
+    .about-title {
+        font-size: 1.8rem;
+        margin-bottom: 25px;
+        padding-bottom: 12px;
+        border-bottom: 2px solid #47220F;
+    }
+    
+    .about-section {
+        margin-bottom: 30px;
+        padding-bottom: 15px;
+    }
+    
+    .about-section-title {
+        font-size: 1.3rem;
+        margin-bottom: 15px;
+        line-height: 1.4;
+    }
+    
+    .about-paragraph {
+        font-size: 0.95rem;
+        line-height: 1.5;
+        text-align: left; /* Для мобилок justify может выглядеть странно */
+        margin-bottom: 12px;
+    }
+    
+    .about-slogan {
+        font-size: 1rem;
+        margin-top: 30px;
+        padding: 0 10px;
+    }
+}
+
+/* Очень маленькие телефоны (до 480px) */
+@media (max-width: 480px) {
+    .about-page {
+        padding: 15px 10px;
+        margin-top: 7vh;
+    }
+    
+    .about-container {
+        padding: 20px 15px;
+    }
+    
+    .about-title {
+        font-size: 1.6rem;
+        margin-bottom: 20px;
+        padding-bottom: 10px;
+    }
+    
+    .about-section-title {
+        font-size: 1.2rem;
+        margin-bottom: 12px;
+    }
+    
+    .about-paragraph {
+        font-size: 0.9rem;
+        line-height: 1.4;
+    }
+    
+    .about-slogan {
+        font-size: 0.95rem;
+        margin-top: 25px;
+    }
+}
+
+/* Портретная ориентация на планшетах */
+@media (min-width: 768px) and (max-width: 1024px) and (orientation: portrait) {
+    .about-page {
+        padding: 30px 20px;
+    }
+    
+    .about-container {
+        padding: 30px;
+        max-width: 90%;
+    }
+    
+    .about-title {
+        font-size: 2rem;
+    }
+}
+
+/* Ландшафтная ориентация на телефонах */
+@media (max-width: 767px) and (orientation: landscape) {
+    .about-page {
+        padding: 15px 20px;
+    }
+    
+    .about-container {
+        padding: 20px;
+    }
+    
+    .about-title {
+        font-size: 1.6rem;
+    }
+    
+    .about-section-title {
+        font-size: 1.2rem;
+    }
+    
+    .about-paragraph {
+        font-size: 0.9rem;
+    }
+}

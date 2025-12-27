@@ -1,0 +1,242 @@
+/* CategoryPage.css */
+.category-page {
+    padding: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+    min-height: 100vh;
+    margin: 12vh 10vw 0 10vw ;
+  }
+  
+  .loading {
+    text-align: center;
+    padding: 60px 20px;
+    font-size: 18px;
+    color: #666;
+  }
+  
+  /* Десктоп: > 1024px */
+  .category-header {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #f0f0f0;
+  }
+  
+  .category-title {
+    font-size: 2.5rem;
+    color: #47220F;
+    margin: 0;
+    flex: 1;
+  }
+  
+  /* .category-image {
+    width: 300px;
+    height: 200px;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  
+  .category-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  } */
+  
+  .subcategories-container {
+    margin-top: 30px;
+  }
+  
+  .subcategory-section {
+    margin-bottom: 60px;
+  }
+  
+  .subcategory-title {
+    font-size: 1.8rem;
+    color: #47220F;
+    border-left: 5px solid #47220F;
+    padding-left: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .no-products {
+    text-align: center;
+    padding: 40px;
+    color: #47220F;
+    font-size: 1.1rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+  }
+  
+  /* Продукты: десктоп сетка 4 колонки */
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+  }
+  
+  .product-card {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    height: 100%;
+  }
+  
+  .product-card:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    transform: translateY(-5px);
+    border-color: #47220F;
+  }
+  
+  .product-image-cont {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    /* background: #f8f9fa; */
+  }
+  
+  .product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+  
+  .product-card:hover .product-image {
+    transform: scale(1.05);
+  }
+  
+  .product-card-content {
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .product-name {
+    font-size: 1.2rem;
+    margin: 0 0 10px 0;
+    color: #47220F;
+    line-height: 1.4;
+  }
+  
+  .product-description {
+    font-size: 0.95rem;
+    color: #47220F;
+    line-height: 1.5;
+    margin-bottom: 15px;
+    flex: 1;
+  }
+  
+  .product-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 15px;
+    border-top: 1px solid #f0f0f0;
+  }
+  
+  
+  /* Планшет: 768px - 1024px */
+  @media (max-width: 1024px) {
+    .category-page {
+      padding: 15px;
+    }
+    
+    .category-header {
+      flex-direction: column;
+      gap: 20px;
+      text-align: center;
+    }
+    
+    .category-title {
+      font-size: 2rem;
+    }
+    
+    /* .category-image {
+      width: 100%;
+      max-width: 400px;
+      margin: 0 auto;
+    } */
+    
+    .products-grid {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    
+    .subcategory-title {
+      font-size: 1.6rem;
+    }
+  }
+  
+  /* Телефон: < 768px */
+  @media (max-width: 768px) {
+    .category-page {
+      padding: 10px;
+    }
+    
+    .category-title {
+      font-size: 1.6rem;
+    }
+    
+    /* .category-image {
+      height: 150px;
+    }
+     */
+    .subcategory-title {
+      font-size: 1.4rem;
+      padding-left: 15px;
+      margin-bottom: 20px;
+    }
+    
+    .products-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+    
+    .product-image-conts {
+      height: 150px;
+    }
+    
+    .product-card-content {
+      padding: 15px;
+    }
+    
+    .product-name {
+      font-size: 1.1rem;
+    }
+    
+    .product-description {
+      font-size: 0.9rem;
+    }
+    
+    .product-info {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+  }
+  
+  /* Очень маленькие телефоны: < 480px */
+  @media (max-width: 480px) {
+    .products-grid {
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+    
+    .category-title {
+      font-size: 1.4rem;
+    }
+    
+    .subcategory-title {
+      font-size: 1.2rem;
+    }
+  }

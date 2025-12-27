@@ -1,0 +1,326 @@
+
+.history-page {
+    display: flex;
+    min-height: 100vh;
+    padding: 20px;
+    gap: 40px;
+    position: relative;
+    margin-top: 15vh;
+  }
+  
+  .history-cards {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-left: 60px;
+  }
+  
+  .history-card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border-left: 5px solid #47220F;
+    position: relative;
+    opacity: 0.7;
+    transform: translateX(-20px);
+    transition: all 0.4s ease;
+    display: flex;
+  }
+
+  
+  .history-card.active {
+    opacity: 1;
+    transform: translateX(0);
+    border-left-color: #855137;
+    box-shadow: 0 15px 40px rgba(42, 157, 143, 0.15);
+  }
+  
+  .history-card-year {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #47220F;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+  }
+  
+  .history-card-year::before {
+    content: '';
+    position: absolute;
+    left: -45px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #47220F;
+    border: 4px solid white;
+    box-shadow: 0 0 0 3px #47220F;
+    transition: all 0.3s ease;
+    z-index: 2;
+  }
+  
+  .history-card.active .history-card-year::before {
+    background: #855137;
+    box-shadow: 0 0 0 3px #855137;
+    width: 24px;
+    height: 24px;
+    left: -47px;
+  }
+  
+  .history-card-description {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #47220F;
+    margin-bottom: 20px;
+  }
+  
+  .history-card-image {
+    width: 100%;
+    max-width: 400px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-top: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+  
+  .history-card-image:hover {
+    transform: scale(1.02);
+  }
+  
+  /* Правая часть - Таймлайн */
+  .history-timeline {
+    width: 300px;
+    position: sticky;
+    top: 15vh;
+    align-self: flex-start;
+    background: white;
+    padding: 30px 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    height: fit-content;
+    max-height: calc(100vh - 40px);
+    overflow-y: auto;
+  }
+  
+  .timeline-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #47220F;
+    margin-bottom: 2vh;
+    text-align: center;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #f1faee;
+  }
+  
+  .timeline-items {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .timeline-item {
+    padding: 10px 20px;
+    background: #f8f9fa;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 4px;
+    background: #47220F;
+    transition: all 0.3s ease;
+  }
+  
+  .timeline-item:hover {
+    background: #e9ecef;
+    transform: translateX(5px);
+    border-color: #855137;
+  }
+  
+  .timeline-item:hover::before {
+    width: 6px;
+    background: #855137;
+  }
+  
+  .timeline-item.active {
+    background: #F3EDDD;
+    color: #47220F;
+    border-color: #F3EDDD;
+    transform: translateX(5px);
+  }
+  
+  .timeline-item.active::before {
+    /* background: white; */
+    width: 6px;
+  }
+  
+  .timeline-year {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: inherit;
+    position: relative;
+    z-index: 1;
+  }
+  
+  
+  .timeline-item:not(.active) .timeline-year {
+    color: #47220F;
+  }
+  
+  .history-cards::before {
+    content: '';
+    position: absolute;
+    left: 40px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: #47220F;
+    border-radius: 3px;
+  }
+  
+  /* Адаптация для планшетов */
+  @media (max-width: 1024px) {
+    .history-page {
+      flex-direction: column;
+      gap: 30px;
+    }
+    
+    .history-timeline {
+      width: 100%;
+      position: static;
+      order: -1;
+      max-height: none;
+    }
+    
+    .history-cards {
+      margin-left: 40px;
+    }
+    
+    .history-cards::before {
+      left: 20px;
+    }
+    
+    .history-card-year::before {
+      left: -35px;
+    }
+    
+    .history-card.active .history-card-year::before {
+      left: -37px;
+    }
+    
+    .timeline-items {
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    
+    .timeline-item {
+      flex: 0 0 calc(33.333% - 10px);
+      text-align: center;
+    }
+    
+    .timeline-item::before {
+      display: none;
+    }
+  }
+  
+  /* Адаптация для телефонов */
+  @media (max-width: 768px) {
+    .history-page {
+      padding: 15px;
+      gap: 20px;
+    }
+    
+    .history-cards {
+      margin-left: 30px;
+    }
+    
+    .history-cards::before {
+      left: 15px;
+    }
+    
+    .history-card {
+      padding: 20px;
+      border-left-width: 4px;
+    }
+    
+    .history-card-year {
+      font-size: 1.5rem;
+    }
+    
+    .history-card-year::before {
+      left: -30px;
+      width: 16px;
+      height: 16px;
+    }
+    
+    .history-card.active .history-card-year::before {
+      left: -32px;
+      width: 20px;
+      height: 20px;
+    }
+    
+    .history-card-description {
+      font-size: 1rem;
+    }
+    
+    .history-card-image {
+      height: 200px;
+    }
+    
+    .timeline-title {
+      font-size: 1.3rem;
+      margin-bottom: 20px;
+    }
+    
+    .timeline-item {
+      flex: 0 0 calc(50% - 10px);
+      padding: 12px 15px;
+    }
+    
+    .timeline-year {
+      font-size: 1.1rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .history-cards {
+      margin-left: 25px;
+    }
+    
+    .history-cards::before {
+      left: 10px;
+    }
+    
+    .history-card-year::before {
+      left: -25px;
+    }
+    
+    .history-card.active .history-card-year::before {
+      left: -27px;
+    }
+    
+    .timeline-item {
+      flex: 0 0 100%;
+    }
+    
+    .history-card-image {
+      height: 180px;
+    }
+  }

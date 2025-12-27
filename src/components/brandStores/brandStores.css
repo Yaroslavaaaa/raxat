@@ -1,0 +1,270 @@
+.brand-stores {
+    max-width: 1200px;
+    margin: 12vh 15vw 0 15vw ;
+    padding: 40px 20px;
+  }
+  
+  .stores-header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 30px;
+    border-bottom: 2px solid #F3EDDD;
+  }
+  
+  .stores-title {
+    font-size: 2.5rem;
+    color: #47220F;
+    margin-bottom: 16px;
+    font-weight: 700;
+  }
+  
+  .stores-subtitle {
+    font-size: 1.1rem;
+    color: #666;
+    max-width: 800px;
+    margin: 0 auto 24px;
+    line-height: 1.6;
+  }
+  .contact-info span {
+    font-size: 1.2rem;
+  }
+  
+  .phone-link {
+    color: #47220F;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  
+  .phone-link:hover {
+    color: #8a4b2b;
+    text-decoration: underline;
+  }
+  
+  .filters-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    padding: 20px;
+    background: #F3EDDD;
+    border-radius: 12px;
+  }
+  
+  .city-filter {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .filter-label {
+    font-weight: 600;
+    color: #47220F;
+    font-size: 0.95rem;
+  }
+  
+  .city-select {
+    padding: 12px 20px;
+    border: 2px solid #47220F;
+    border-radius: 8px;
+    background: white;
+    color: #47220F;
+    font-size: 1rem;
+    cursor: pointer;
+    min-width: 200px;
+    transition: all 0.3s ease;
+  }
+  
+  .city-select:focus {
+    outline: none;
+    border-color: #8a4b2b;
+    box-shadow: 0 0 0 3px rgba(139, 75, 43, 0.1);
+  }
+  
+  .stores-count {
+    font-weight: 600;
+    color: #47220F;
+    font-size: 1rem;
+  }
+  
+  /* Table Styles */
+  .stores-table-container {
+    overflow-x: auto;
+    margin-top: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(71, 34, 15, 0.08);
+  }
+  
+  .stores-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+  }
+  
+  .stores-table th,
+  .stores-table td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #F3EDDD;
+  }
+  
+  .stores-table thead {
+    background: #47220F;
+  }
+  
+  .table-header {
+    color: white;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 18px 16px;
+    white-space: nowrap;
+  }
+  
+  .store-row {
+    transition: background-color 0.3s ease;
+  }
+  
+  .store-row:hover {
+    background-color: rgba(243, 237, 221, 0.3);
+  }
+  
+  .store-cell {
+    vertical-align: top;
+    color: #444;
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+  
+  .store-name-cell {
+    font-weight: 600;
+    color: #47220F;
+    min-width: 200px;
+  }
+  
+  .store-name {
+    font-size: 1rem;
+    margin-bottom: 4px;
+  }
+  
+  .store-type {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .store-type.retail {
+    background: rgba(71, 34, 15, 0.1);
+    color: #47220F;
+  }
+  
+  .store-type.wholesale {
+    background: rgba(243, 237, 221, 0.8);
+    color: #8a4b2b;
+  }
+  
+  .store-address,
+  .store-hours {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .info-icon {
+    font-size: 1rem;
+    color: #47220F;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  
+  .store-phones {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  
+  .store-notes {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+  
+  .no-stores-message {
+    text-align: center;
+    padding: 40px;
+    background: #F3EDDD;
+    border-radius: 12px;
+    color: #47220F;
+    font-size: 1.1rem;
+    margin-top: 20px;
+  }
+  
+  .no-stores-message p {
+    margin: 0;
+  }
+  
+  @media (max-width: 1024px) {
+    .stores-table {
+      min-width: 900px;
+    }
+    
+    .stores-table th,
+    .stores-table td {
+      padding: 12px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .brand-stores {
+      padding: 20px 15px;
+    }
+    
+    .stores-title {
+      font-size: 2rem;
+    }
+    
+    .filters-section {
+      flex-direction: column;
+      gap: 20px;
+      align-items: stretch;
+    }
+    
+    .city-select {
+      width: 100%;
+    }
+    
+    .contact-info {
+      flex-direction: column;
+      text-align: center;
+      gap: 8px;
+    }
+    
+    .table-header {
+      font-size: 0.85rem;
+      padding: 14px 12px;
+    }
+    
+    .store-cell {
+      font-size: 0.9rem;
+      padding: 10px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .stores-title {
+      font-size: 1.8rem;
+    }
+    
+    .contact-info {
+      padding: 10px 16px;
+    }
+    
+    .phone-link {
+      font-size: 0.9rem;
+    }
+  }
