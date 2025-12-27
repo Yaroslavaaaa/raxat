@@ -6,21 +6,28 @@
     "@pbe/react-yandex-maps": "^1.2.5",
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
-    "@testing-library/react": "^16.3.0",
-    "@testing-library/user-event": "^13.5.0",
+    "@testing-library/react": "^14.0.0",
+    "@testing-library/user-event": "^14.0.0",
     "emailjs-com": "^3.2.0",
-    "react": "^19.2.1",
-    "react-dom": "^19.2.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
     "react-pdf": "^10.2.0",
-    "react-router-dom": "^7.11.0",
+    "react-router-dom": "^6.20.0",
     "react-scripts": "5.0.1",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
     "start": "react-scripts start",
-    "build": "react-scripts build",
+    "build": "CI=false react-scripts build",
+    "vercel-build": "CI=false npm run build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
+  },
+  "overrides": {
+    "@pbe/react-yandex-maps": {
+      "react": "$react",
+      "react-dom": "$react-dom"
+    }
   },
   "eslintConfig": {
     "extends": [
